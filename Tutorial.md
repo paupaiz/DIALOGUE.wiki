@@ -10,7 +10,7 @@ make.cell.type(name = "Cell.type.name",tpm,samples,X,metadata)
 
 where `name` is the cell type name (e.g., "macrophage", "DC", etc.);
 
-`tpm` (m x n) is the single-cell gene expression;
+`tpm` (m x n) is the single-cell gene expression matrix;
 
 `samples` (n x 1) is the sample identity of each cell; if the data has spatial coordinates then each niche within the tissue is considered to be a different "sample", giving more statistical power to identify multicellular programs (MCPs);
 
